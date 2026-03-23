@@ -1,0 +1,17 @@
+# Python
+venv/
+mental_health_ai/venv/
+__pycache__/
+*.pyc
+.env
+
+# Node.js
+node_modules/
+mental_health_backend/node_modules/
+
+# VS Code
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
